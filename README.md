@@ -1,7 +1,7 @@
 ### Hi there 👋
-⏳ Year progress { █████████████████████████████▁ } 99.08 %
+⏳ Year progress { █████████████████████████████▁ } 99.20 %
 ---
 ![snake animation](https://raw.githubusercontent.com/huxiaohuanzhai/huxiaohuanzhai/output/github-snake.gif)
 ---
-⏰ Updated on Mon, 28 Dec 2026 15:49:54 GMT
+⏰ Updated on Tue, 29 Dec 2026 01:33:33 GMT
 
